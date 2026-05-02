@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>copy&paste</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>   
+
+<p id="p">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Incidunt, voluptatum! Commodi sequi atque quasi,
+    aperiam cupiditate ullam repudiandae ratione quos iusto maxime doloremque itaque corrupti, sint dolore? Blanditiis,
+    voluptatum nam?</p>
+    <textarea name="" id="t"></textarea>
+    <script > 
+        p.addEventListener('copy',(e)=>{
+            e.preventDefault();
+            window.alert('copy not allow')
+        })
+        t.addEventListener('paste',(e)=>{
+            e.preventDefault();
+            alert('paste not allow');
+        });
+    </script>
+</body>
+</html>
